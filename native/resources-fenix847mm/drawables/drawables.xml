@@ -1,0 +1,5 @@
+<drawables xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <!-- generated at 65x65, the size fenix847mm asks for -->
+    <bitmap id="LauncherIcon" filename="launcher_icon.png" />
+    <bitmap id="BitmapStaticNativeBackground" filename="BitmapStaticNativeBackground.png" />
+</drawables>

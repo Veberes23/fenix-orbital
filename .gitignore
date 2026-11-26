@@ -1,0 +1,8 @@
+/release/
+*.prg
+*.prg.debug.xml
+*.iq
+developer_key.*
+native/bin/
+native/gen/
+.DS_Store

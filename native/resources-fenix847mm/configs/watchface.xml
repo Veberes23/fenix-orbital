@@ -1,0 +1,31 @@
+<resources xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <watchface-config>
+        <styles>
+            <style id="0" default="true" label="@Strings.ConfigStyle0"/>
+            <style id="1" label="@Strings.ConfigStyle1"/>
+            <style id="2" label="@Strings.ConfigStyle2"/>
+            <style id="3" label="@Strings.ConfigStyle3"/>
+            <style id="4" label="@Strings.ConfigStyle4"/>
+        </styles>
+        <accentColors>
+            <color default="true" label="@Strings.ConfigAccentColor0">0x91C7FF</color>
+            <color label="@Strings.ConfigAccentColor1">0xF1F7FF</color>
+            <color label="@Strings.ConfigAccentColor2">0xDFC38A</color>
+            <color label="@Strings.ConfigAccentColor3">0xFFAD66</color>
+            <color label="@Strings.ConfigAccentColor4">0xB5A0EA</color>
+            <color label="@Strings.ConfigAccentColor5">0x8ECDB4</color>
+            <color label="@Strings.ConfigAccentColor6">0xEAA09A</color>
+            <color label="@Strings.ConfigAccentColor7">0x81D5DC</color>
+        </accentColors>
+        <dataColors>
+            <color default="true" label="@Strings.ConfigDataColor0">0xF1F7FF</color>
+            <color label="@Strings.ConfigDataColor1">0xA8D8FF</color>
+            <color label="@Strings.ConfigDataColor2">0xF1D6A0</color>
+            <color label="@Strings.ConfigDataColor3">0xFFC487</color>
+            <color label="@Strings.ConfigDataColor4">0xC6B2FF</color>
+            <color label="@Strings.ConfigDataColor5">0xA2E2CA</color>
+            <color label="@Strings.ConfigDataColor6">0xFFA9A3</color>
+            <color label="@Strings.ConfigDataColor7">0xA3E6EA</color>
+        </dataColors>
+    </watchface-config>
+</resources>

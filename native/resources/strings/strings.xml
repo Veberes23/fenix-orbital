@@ -1,0 +1,24 @@
+<strings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <string id="AppName">Fenix Orbital</string>
+    <string id="ConfigStyle0">BLUE LINES</string>
+    <string id="ConfigStyle1">MONO LINES</string>
+    <string id="ConfigStyle2">GOLD LINES</string>
+    <string id="ConfigStyle3">VIOLET LINES</string>
+    <string id="ConfigStyle4">MINT LINES</string>
+    <string id="ConfigAccentColor0">ICE</string>
+    <string id="ConfigAccentColor1">WHITE</string>
+    <string id="ConfigAccentColor2">GOLD</string>
+    <string id="ConfigAccentColor3">AMBER</string>
+    <string id="ConfigAccentColor4">VIOLET</string>
+    <string id="ConfigAccentColor5">MINT</string>
+    <string id="ConfigAccentColor6">CORAL</string>
+    <string id="ConfigAccentColor7">CYAN</string>
+    <string id="ConfigDataColor0">WHITE</string>
+    <string id="ConfigDataColor1">ICE</string>
+    <string id="ConfigDataColor2">GOLD</string>
+    <string id="ConfigDataColor3">AMBER</string>
+    <string id="ConfigDataColor4">VIOLET</string>
+    <string id="ConfigDataColor5">MINT</string>
+    <string id="ConfigDataColor6">CORAL</string>
+    <string id="ConfigDataColor7">CYAN</string>
+</strings>

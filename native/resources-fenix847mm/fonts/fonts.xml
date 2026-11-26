@@ -1,0 +1,25 @@
+<fonts xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <!-- clock: InterDisplay-Light.ttf at 82px, 11 glyphs -->
+    <font id="FontClock" filename="clock.fnt" filter="0123456789:" antialias="false" />
+    <!-- reading: Inter-Regular.ttf at 26px, 11 glyphs -->
+    <font id="FontReading" filename="reading.fnt" filter="-0123456789" antialias="false" />
+    <!-- label: Inter-Medium.ttf at 17px, 22 glyphs -->
+    <font id="FontLabel" filename="label.fnt" filter="ABCDEFGHIJLMNOPRSTUVWY" antialias="false" />
+    <!-- micro: Inter-Medium.ttf at 13px, 21 glyphs -->
+    <font id="FontMicro" filename="micro.fnt" filter="%-.0123456789AMPbdhmp" antialias="false" />
+    <!-- small: Inter-Regular.ttf at 21px, 18 glyphs -->
+    <font id="FontSmall" filename="small.fnt" filter="-./0123456789:Cms°" antialias="false" />
+    <!-- forecast: Inter-Regular.ttf at 20px, 10 glyphs -->
+    <font id="FontForecast" filename="forecast.fnt" filter="" antialias="false" />
+    <!-- metric: BarlowCondensed-ExtraLight.ttf at 32px, 10 glyphs -->
+    <font id="FontMetric" filename="metric.fnt" filter="" antialias="false" />
+    <!-- date_numeric: Inter-Medium.ttf at 20px, 64 glyphs -->
+    <font id="FontDateNumeric" filename="date_numeric.fnt" filter=" .0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz" antialias="false" />
+    <!-- rain_reading: Inter-Regular.ttf at 24px, 12 glyphs -->
+    <font id="FontRainReading" filename="rain_reading.fnt" filter="%-0123456789" antialias="false" />
+    <!-- battery_reading: Inter-Medium.ttf at 16px, 13 glyphs -->
+    <font id="FontBatteryReading" filename="battery_reading.fnt" filter="%-0123456789d" antialias="false" />
+    <!-- icon_34px_level_moon: SymbolsNerdFont-Regular.ttf at 40px, 8 glyphs -->
+    <!-- filter omitted: icon_34px_level_moon needs a glyph above U+FFFF, which the resource compiler's filter parsing cannot represent -->
+    <font id="FontIcon34pxLevelMoon" filename="icon_34px_level_moon.fnt" antialias="false" />
+</fonts>
